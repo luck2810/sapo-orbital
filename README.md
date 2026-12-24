@@ -2,6 +2,10 @@
 
 Jogo arcade HTML5 de um toque: ajude um sapo astronauta a saltar entre planetas, coletar moscas e escapar da gosma orbital.
 
+## Jogar online
+
+[**Abrir Sapo Orbital no navegador**](https://raw.githack.com/luck2810/sapo-orbital/main/index.html)
+
 ## Como jogar
 
 - Toque, clique ou pressione **Espaço** para saltar.
